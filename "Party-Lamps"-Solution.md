@@ -1,4 +1,4 @@
-First, it is important to realize that A) order does not matter for the button presses, and B) any button pressed an even number of times is the same as a button pressed 0 times, and any button pressed an odd number of times is the same thing as a button pressed no times (this allows us to represent press combinations as 4-bit binary numbers).
+First, it is important to realize that A) order does not matter for the button presses, and B) any button pressed an even number of times is the same as a button pressed 0 times, and any button pressed an odd number of times is the same thing as a button pressed one time (this allows us to represent press combinations as 4-bit binary numbers).
 
 I broke this down into the following steps.
 1. Read the inputs which dictate the necessary properties of the final state.
